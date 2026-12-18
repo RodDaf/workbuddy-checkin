@@ -28,6 +28,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+$ProgressPreference = "SilentlyContinue"
 try {
   $utf8 = New-Object System.Text.UTF8Encoding($false)
   [Console]::OutputEncoding = $utf8

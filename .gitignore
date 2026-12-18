@@ -1,0 +1,6 @@
+logs/
+reports/
+node_modules/
+config/notify.json
+config/schedule.json
+*.log

@@ -1,0 +1,8 @@
+{
+  "feishu": {
+    "enabled": false
+  },
+  "dingtalk": {
+    "enabled": false
+  }
+}
